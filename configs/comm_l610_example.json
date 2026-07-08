@@ -1,0 +1,15 @@
+{
+  "timestamp": 0,
+  "module": "ADP-L610-Arduino_V2.0",
+  "operator": "Example Operator",
+  "network_type": "LTE Cat.1",
+  "apn": "example-apn",
+  "sim_status": "READY",
+  "registered": true,
+  "csq": 22,
+  "signal_dbm": -69,
+  "ip": "192.0.2.10",
+  "mode": "MQTT",
+  "upload_ok": true,
+  "last_upload_time": "1970-01-01 00:00:00"
+}

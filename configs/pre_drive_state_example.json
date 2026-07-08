@@ -1,0 +1,11 @@
+{
+  "sleep_hours": 7.5,
+  "stayed_up_late": false,
+  "night_shift": false,
+  "fever_or_cold": false,
+  "drank_alcohol": false,
+  "medicine_drowsy": false,
+  "after_meal_sleepy": false,
+  "low_blood_sugar": false,
+  "self_sleepy": false
+}

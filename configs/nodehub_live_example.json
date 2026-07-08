@@ -1,0 +1,10 @@
+{
+  "timestamp": 0,
+  "fatigue_risk": 0.0,
+  "confidence": 1.0,
+  "mask": false,
+  "occlusion": "normal",
+  "eye_closed": false,
+  "mouth_open": false,
+  "yawn": false
+}

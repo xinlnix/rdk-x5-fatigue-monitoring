@@ -1,0 +1,50 @@
+.DS_Store
+.codex-core-build/
+
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+!core/*.pyd
+.pytest_cache/
+
+# Private detector source stays local.
+src/eye_state_mediapipe_local.py
+src/driver_face_data/
+src/*.lock
+
+# Runtime outputs and private evidence.
+data/*
+!data/.gitkeep
+driver_face_data/
+dataset_collection/
+event_evidence/
+logs/
+cloud_alert_demo_events.jsonl
+*.jsonl
+*.csv
+*.log
+*.db
+*.sqlite
+*.sqlite3
+
+# Real photos/videos are private by default.
+*.jpg
+*.jpeg
+*.mp4
+*.avi
+
+# Public diagrams are allowed.
+*.png
+!media/*.png
+
+# Publish only curated docs; keep editable sources, contest files, build caches
+# and real-device photos local.
+docs/*
+!docs/project_report.pdf
+!docs/NODEHUB_SUBMISSION.md
+
+*.zip
+*.rar
+*.7z

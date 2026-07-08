@@ -1,0 +1,33 @@
+基于 RDK X5 的智能疲劳驾驶柔性检测系统 - 公开验证包
+
+一、公开内容
+本仓库公开配置示例、模块适配器、运行脚本、本机看板、项目报告和架构图。
+
+二、闭源核心
+核心检测源码不公开提交，公开验证时使用：
+core\fatigue_detector_py39.pyz
+
+该运行包需要 CPython 3.9，并依赖 OpenCV、MediaPipe、NumPy、Pillow 和 pySerial。
+
+三、Windows 本机演示运行
+双击：
+启动疲劳检测.bat
+
+或在 PowerShell 中运行：
+powershell -NoProfile -ExecutionPolicy Bypass -File .\scripts\run_windows_demo.ps1
+
+四、RDK X5 / Linux 运行
+bash scripts/run_rdk_demo.sh
+
+五、运行前提
+pip install -r requirements.txt
+
+六、模型文件
+人脸关键点模型：
+models\face_landmarker.task
+
+手部关键点模型：
+models\hand_landmarker.task
+
+七、隐私说明
+请勿提交真实驾驶员人脸样本、驾驶员数据库、事件证据图、历史日志、JSONL/CSV 运行数据和私有检测源码。

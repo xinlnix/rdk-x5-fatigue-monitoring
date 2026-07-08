@@ -1,0 +1,5 @@
+RDK X5 Intelligent Fatigue Driver Monitoring System
+
+This project uses MediaPipe Tasks models for face and hand landmarks.
+Please review the corresponding upstream model and framework licenses before commercial deployment.
+

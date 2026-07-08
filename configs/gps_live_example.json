@@ -1,0 +1,14 @@
+{
+  "timestamp": 0,
+  "source": "Example NMEA GPS",
+  "valid": true,
+  "latitude": 0.0,
+  "longitude": 0.0,
+  "speed_kmh": 36.5,
+  "course_deg": 82.0,
+  "altitude_m": 0.0,
+  "satellites": 12,
+  "hdop": 0.9,
+  "accuracy_m": 4.5,
+  "gps_time": "1970-01-01T00:00:00Z"
+}

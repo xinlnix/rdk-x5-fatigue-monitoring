@@ -1,0 +1,16 @@
+{
+  "source": "rdk_nodehub_yolo_or_manual_demo",
+  "timestamp": 0,
+  "phone": {"detected": false, "confidence": 0.0},
+  "smoking": {"detected": false, "confidence": 0.0},
+  "drinking": {"detected": false, "confidence": 0.0},
+  "mask": {"detected": false, "confidence": 0.0},
+  "sunglasses": {"detected": false, "confidence": 0.0},
+  "seatbelt": {"detected": true, "confidence": 0.90},
+  "hand_face": {"detected": false, "confidence": 0.0},
+  "hand_eye": {"detected": false, "confidence": 0.0},
+  "hand_mouth": {"detected": false, "confidence": 0.0},
+  "driver_present": {"detected": true, "confidence": 0.90},
+  "driver_absent": {"detected": false, "confidence": 0.0},
+  "body_slump": {"detected": false, "confidence": 0.0}
+}
